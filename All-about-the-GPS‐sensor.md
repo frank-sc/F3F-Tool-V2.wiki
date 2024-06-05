@@ -1,4 +1,4 @@
-## Sensor requirements
+## Sensor requirements (for F3F-Tool 2.x)
 The F3F-Tool should work with all GPS-sensors with sufficient accuracy and data rate (10 Hz). It's strongly recommended to use sensors of the latest generation.<br>
 Of course the sensor must support Jeti telemetry. Also it must and provide:
 - lattitude
