@@ -2,7 +2,7 @@ Welcome to the F3F-Tool wiki!
 Here you find additional infomation for using F3F-Tool **Version 2.x**
 
 - [All about the GPS sensor](All-about-the-GPS‐sensor)<br>
-- [Installation-of-'HEAD'](Installation-of-'HEAD')
+- [Installation-of-current-code-base-('HEAD')](Installation-of-current-code-base-('HEAD'))
 
 
 # Links:
