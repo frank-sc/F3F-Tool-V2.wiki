@@ -6,7 +6,7 @@ Of course the sensor must support Jeti telemetry. Also it must and provide:
 - speed
 - flight direction (new for F3F-Tool Version 2.x)
 
-**Important: If you are coming from F3F-Tool 1.x and reduced your telemetry-values as proposed it is strongly recommended to enable the 'flight direction' value for use with Version 2.x_**
+**_Important: If you are coming from F3F-Tool 1.x and reduced your telemetry-values as proposed it is strongly recommended to enable the 'flight direction' value for use with Version 2.x_**
 
 ## Tested sensors
 I tested the tool with:
