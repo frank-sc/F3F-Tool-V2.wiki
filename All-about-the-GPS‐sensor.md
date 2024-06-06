@@ -39,3 +39,4 @@ Here some pics of my installation in a Freestyler 5/6 fuselage. You might have t
 ![Sensor01](images/Sensor01.jpg)
 ![Sensor02](images/Sensor02.jpg)
 ![Sensor03](images/Sensor03.jpg)
+![Sensor04](images/Sensor04.jpg)
