@@ -30,7 +30,10 @@ Sample for a 'SM GPS-Logger 3' configuration on PC via 'SM GPS-Konverter'
 ![GPS Logger Config](images/GpsLoggerConfig.jpg)
 
 ## Sensor installation in the model 
-On instruction of the manufacturer the GPS-Antenna should point to the top (during the flight, not necessarily on the table, where some of the current models lie the other way around :). Also the antenna should not be covered by carbon or metal.
+On instruction of the manufacturer the GPS-Antenna should point to the top (during the flight, not necessarily on the table, where some of the current models lie the other way around :). Also the antenna should not be covered by carbon, metal or cables. It will work and the sensor will find sufficient satellites, but the accuracy decreases significantly, we tested this.
+
+![Antenna down](images/Ant_down.jpg)  ![Antenna covered](images/Ant_covered.jpg)
+
 It may be a good idea to shorten the sensor's cable, cause it's getting pretty tight in a modern fuselage.
 The sensor is simply connected to the receivers 'ext' slot, what might bring the challenge to care about power supply, if this was done before via 'ext' on a 6 channel RX (like i did). So you need a Y-cable, or power supply must be switched to another channel.
 
